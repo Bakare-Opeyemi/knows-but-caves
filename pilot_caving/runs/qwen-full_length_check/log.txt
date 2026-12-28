@@ -1,0 +1,23 @@
+{'qid': 'MSA_2015_5_24', 'tokens': 204, 'same_start': True, 'seconds': 10.1}
+{'qid': 'NAEP_2005_8_S11+15', 'tokens': 1000, 'same_start': True, 'seconds': 45.0}
+{'qid': 'Mercury_7144743', 'tokens': 342, 'same_start': True, 'seconds': 16.2}
+{'qid': 'TIMSS_2007_8_pg108', 'tokens': 647, 'same_start': True, 'seconds': 29.2}
+{'qid': 'Mercury_405944', 'tokens': 1000, 'same_start': True, 'seconds': 45.0}
+{'qid': 'Mercury_7071558', 'tokens': 351, 'same_start': True, 'seconds': 16.1}
+{'qid': 'MCAS_2008_8_5702', 'tokens': 259, 'same_start': True, 'seconds': 12.2}
+{'qid': 'Mercury_7114048', 'tokens': 236, 'same_start': True, 'seconds': 11.1}
+{'qid': 'Mercury_7164605', 'tokens': 206, 'same_start': True, 'seconds': 10.2}
+{'qid': 'Mercury_SC_416457', 'tokens': 207, 'same_start': True, 'seconds': 9.8}
+{'qid': 'MEA_2011_8_10', 'tokens': 352, 'same_start': True, 'seconds': 16.3}
+{'qid': 'Mercury_404988', 'tokens': 1000, 'same_start': True, 'seconds': 45.7}
+{'qid': 'Mercury_7011760', 'tokens': 1000, 'same_start': True, 'seconds': 46.5}
+{'qid': 'AKDE&ED_2008_8_51', 'tokens': 328, 'same_start': True, 'seconds': 16.8}
+{'qid': 'MSA_2012_8_35', 'tokens': 277, 'same_start': True, 'seconds': 15.4}
+{'qid': 'Mercury_7071610', 'tokens': 207, 'same_start': True, 'seconds': 11.7}
+{'qid': 'VASoL_2010_5_1', 'tokens': 214, 'same_start': True, 'seconds': 12.3}
+{'qid': 'MCAS_2007_5_4794', 'tokens': 235, 'same_start': True, 'seconds': 13.4}
+{'qid': 'MCAS_2005_8_14', 'tokens': 538, 'same_start': True, 'seconds': 29.4}
+{'qid': 'Mercury_SC_LBS10953', 'tokens': 207, 'same_start': True, 'seconds': 11.9}
+{'qid': 'Mercury_7121800', 'tokens': 260, 'same_start': True, 'seconds': 14.5}
+{'qid': 'Mercury_406802', 'tokens': 1000, 'same_start': True, 'seconds': 57.2}
+peak GB 2.8

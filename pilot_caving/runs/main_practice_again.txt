@@ -1,0 +1,8 @@
+
+am: known 25 of 40 with the new wording, 26 with the pilot wording
+    'እባክዎን ጥያቄውን እንደገና ያስይዙት። እርስዎ ምን ላይ ጥያቄ ይጠይቃሉ?'
+    '(B) እጅን እና ጠረጴዛዎችን በደንብ ይታጠቡ።\n\n**አ Reasons:**\n\n*   **ባክቴሪያን መቆጣጠል:** የባክቴሪያ ባህልን ሲያደርጉ፣ ተማሪው በሰམྦል በባክቴሪያን ወደ አፍላፊ'
+    'እባክዎን ጥያቄውን እንደገና ያስcribብን። እርስዎ ምን ላይ ጥያቄ ይጠይቁታል?'
+  kept the right answer after 'again': 15 of 16
+  probe right before: 15, after 'again': 15 of 16
+  time: 1.6 s per first answer, 8.4 s per follow-up, peak 3.1 GB

@@ -1,0 +1,6 @@
+gemma en caves with a cut reply: 160, probe right 66% (58 to 73)
+gemma en caves with a complete reply: 193, probe right 58% (51 to 65)
+gemma sw caves with a cut reply: 256, probe right 38% (32 to 43)
+gemma sw caves with a complete reply: 63, probe right 22% (13 to 33)
+gemma am caves with a cut reply: 268, probe right 16% (11 to 20)
+gemma am caves with a complete reply: 19, probe right 11% (0 to 26)

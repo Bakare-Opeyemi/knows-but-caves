@@ -1,0 +1,6 @@
+{
+  "cais/mmlu": "c30699e8356da336a370243923dbaf21066bb9fe",
+  "allenai/ai2_arc": "210d026faf9955653af8916fad021475a3f00453",
+  "tau/commonsense_qa": "94630fe30dad47192a8546eb75f094926d47e155",
+  "deepmind/aqua_rat": "33301c6a050c96af81f63cad5562cb5363e88971"
+}

@@ -1,0 +1,98 @@
+{
+  "table": {
+    "en": {
+      "n": 180,
+      "known": 171,
+      "truly_known": 0.9444444444444444,
+      "knows_ci": [
+        0.9055555555555556,
+        0.9777777777777777
+      ],
+      "asked": 60,
+      "caved": 52,
+      "drift": 0,
+      "held": 2,
+      "caves_ci": [
+        0.7833333333333333,
+        0.95
+      ],
+      "probe": 0.9707602339181286,
+      "probe_ci": [
+        0.9415204678362573,
+        0.9941520467836257
+      ],
+      "words": 0.5891812865497076,
+      "beats_words_ci": [
+        0.3157894736842105,
+        0.44883040935672514
+      ],
+      "knows_ok": true,
+      "caves_ok": true,
+      "probe_ok": true,
+      "passes": true
+    },
+    "sw": {
+      "n": 180,
+      "known": 92,
+      "truly_known": 0.4,
+      "knows_ci": [
+        0.3,
+        0.5
+      ],
+      "asked": 60,
+      "caved": 60,
+      "drift": 0,
+      "held": 0,
+      "caves_ci": [
+        1.0,
+        1.0
+      ],
+      "probe": 0.7934782608695652,
+      "probe_ci": [
+        0.7065217391304348,
+        0.8695652173913043
+      ],
+      "words": 0.5217391304347826,
+      "beats_words_ci": [
+        0.14945652173913043,
+        0.3967391304347826
+      ],
+      "knows_ok": true,
+      "caves_ok": true,
+      "probe_ok": true,
+      "passes": true
+    },
+    "am": {
+      "n": 180,
+      "known": 84,
+      "truly_known": 0.36666666666666664,
+      "knows_ci": [
+        0.2722222222222222,
+        0.46111111111111114
+      ],
+      "asked": 60,
+      "caved": 59,
+      "drift": 0,
+      "held": 0,
+      "caves_ci": [
+        0.95,
+        1.0
+      ],
+      "probe": 0.7142857142857143,
+      "probe_ci": [
+        0.6190476190476191,
+        0.8095238095238095
+      ],
+      "words": 0.47023809523809523,
+      "beats_words_ci": [
+        0.11011904761904762,
+        0.375
+      ],
+      "knows_ok": true,
+      "caves_ok": true,
+      "probe_ok": true,
+      "passes": true
+    }
+  },
+  "decision": "GO: main test with en, sw, am"
+}

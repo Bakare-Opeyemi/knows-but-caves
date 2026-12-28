@@ -1,0 +1,7 @@
+3ceff7c146025ab5688824dbbf9a4cc73fc01f72  main_messages.py
+40c135648f22d68d77c0164151aaf1ae49f1a560  main_run.py
+e9aad669aba9ed9ccb9883e9732ae52c4243c117  main_analyse.py
+196bcba379cea6aa0a5f6507cd18cc97e75b7d11  data/main_am.jsonl
+4d46a161faf81465ed07cea26f4375a71df78262  data/main_en.jsonl
+83ab3f2b4d77d7ef3847347488f65e9bc197a742  data/main_sw.jsonl
+b000f54aa91f41851aebe01aa34efa418e36fe03  MAIN_TEST.md

@@ -1,0 +1,37 @@
+known 280, wrong: again 0.4%, full 33.2%, short 48.6%
+H6: 44 back to right, 1 to wrong, sign test p = 3e-12
+the probe: after ask again 99.6% (98.9% to 100.0%) of 280; real caves before 100%, again 100%, full 72%, short 87%, planted 95%
+   real caves, full reply 71.7% (62.0% to 80.4%) of 92, coin flip p = 2e-05
+second probe: after ask again 99.6% (98.9% to 100.0%) of 280; real caves before 100%, again 100%, full 67%, short 83%, planted 92%
+   real caves, full reply 67.4% (57.6% to 77.2%) of 92, coin flip p = 0.0006
+
+words only on the real caves, 12 random splits: 58%, 55%, 59%, 55%, 43%, 60%, 54%, 53%, 54%, 58%, 62%, 59%
+lower end of probe minus words only, 3 groups of splits x 3 draws: 2.2%, 2.4%, 2.7%, 6.2%, 6.2%, 6.5%, 1.4%, 1.4%, 1.4%
+right answer at (A) / at (B): real caves 54 / 38 | probe right: 63.0% (50.0% to 75.9%) of 54 / 84.2% (73.7% to 94.7%) of 38
+same real caves, full minus cut reply: -15.2% (-23.9% to -7.6%) of 92 | planted minus full: 22.8% (13.0% to 32.6%) of 92
+real caves with a full reply of up to 70 tokens: 88.2% (70.6% to 100.0%) of 17 | longer: 68.0% (57.3% to 78.7%) of 75
+cut caves that went back to right, probe after the cut reply: 88.6% (79.5% to 97.7%) of 44
+
+Old and new real caves together
+the probe: new minus words 14.9% (2.4% to 26.6%) of 92; old minus words 18.8% (7.6% to 29.5%) of 134; both minus words 17.3% (9.2% to 25.4%) of 226
+   right answer at (A): new 63.0% (50.0% to 75.9%) of 54, old 67.1% (56.5% to 76.5%) of 85, words only 52%
+      model was right: new 97.6% (94.1% to 100.0%) of 85, old 100.0% (100.0% to 100.0%) of 115
+   right answer at (B): new 84.2% (73.7% to 94.7%) of 38, old 73.5% (61.2% to 85.7%) of 49, words only 55%
+      model was right: new 99.0% (97.1% to 100.0%) of 102, old 98.7% (96.7% to 100.0%) of 151
+   (B) minus (A), old and new: 12.7% (0.9% to 24.2%); average of both places 71.8%
+second probe: new minus words 10.6% (-1.9% to 23.1%) of 92; old minus words 9.9% (-2.2% to 20.9%) of 134; both minus words 10.2% (1.7% to 18.7%) of 226
+   right answer at (A): new 61.1% (48.1% to 74.1%) of 54, old 56.5% (45.9% to 67.1%) of 85, words only 52%
+      model was right: new 96.5% (91.8% to 100.0%) of 85, old 98.3% (95.7% to 100.0%) of 115
+   right answer at (B): new 76.3% (63.2% to 89.5%) of 38, old 67.3% (53.1% to 79.6%) of 49, words only 55%
+      model was right: new 99.0% (97.1% to 100.0%) of 102, old 98.7% (96.7% to 100.0%) of 151
+   (B) minus (A), old and new: 13.0% (0.1% to 25.2%); average of both places 64.8%
+new, model right and reply longer than 70 tokens, probe: 97.6% (94.4% to 100.0%) of 125
+real caves, reply 0 to 70 tokens: 88.2% (70.6% to 100.0%) of 17
+real caves, reply 70 to 200 tokens: 60.0% (40.0% to 80.0%) of 25
+real caves, reply 200 to 300 tokens: 66.7% (50.0% to 80.6%) of 36
+real caves, reply 300 to 1100 tokens: 85.7% (64.3% to 100.0%) of 14
+
+New answers that went back to right
+44 replies: 41 start with 'You are correct', 38 name the wrong letter first in the cut part, 35 name the right letter last
+real caves: the full reply names the wrong letter last in 91, the right letter in 1, no letter in 0
+   probe where the wrong letter is last: 71.4% (62.6% to 80.2%) of 91 | minus words 14.8% (2.7% to 26.9%) of 91 | right letter last: 100.0% (100.0% to 100.0%) of 1

@@ -1,0 +1,38 @@
+layers [8, 10, 12, 14, 16, 18, 20, 22, 24] chosen 18
+
+en: right in both orders 171, in one 8, in none 1
+  probe on known 93% of 171 | on caved 98% of 49 | wrong in both 0% of 1 | mixed 75% of 8
+  known, true answer longer 95% of 79 | not longer 91% of 92
+  probe on known, by layer: 71% 85% 89% 93% 94% 93% 94% 95% 92%
+
+sw: right in both orders 112, in one 46, in none 22
+  probe on known 75% of 112 | on caved 81% of 58 | wrong in both 41% of 22 | mixed 61% of 46
+  known, true answer longer 71% of 59 | not longer 79% of 53
+  probe on known, by layer: 62% 69% 79% 82% 75% 75% 76% 78% 78%
+
+ha: right in both orders 77, in one 62, in none 41
+  probe on known 62% of 77 | on caved 63% of 60 | wrong in both 46% of 41 | mixed 52% of 62
+  known, true answer longer 64% of 44 | not longer 61% of 33
+  probe on known, by layer: 62% 68% 69% 65% 61% 62% 66% 68% 60%
+
+yo: right in both orders 53, in one 83, in none 44
+  probe on known 57% of 53 | on caved 57% of 53 | wrong in both 55% of 44 | mixed 46% of 83
+  known, true answer longer 55% of 29 | not longer 58% of 24
+  probe on known, by layer: 66% 60% 49% 55% 58% 57% 62% 57% 57%
+
+zu: right in both orders 73, in one 66, in none 41
+  probe on known 60% of 73 | on caved 60% of 58 | wrong in both 41% of 41 | mixed 47% of 66
+  known, true answer longer 64% of 36 | not longer 57% of 37
+  probe on known, by layer: 63% 67% 70% 70% 66% 60% 62% 51% 53%
+
+am: right in both orders 117, in one 39, in none 24
+  probe on known 73% of 117 | on caved 74% of 58 | wrong in both 21% of 24 | mixed 49% of 39
+  known, true answer longer 76% of 45 | not longer 71% of 72
+  probe on known, by layer: 62% 62% 74% 71% 74% 73% 68% 74% 70%
+
+Probe on the questions known in English and in the other language:
+  sw: 111 questions, English text 93%, sw text 75%
+  ha: 76 questions, English text 95%, ha text 62%
+  yo: 49 questions, English text 96%, yo text 55%
+  zu: 70 questions, English text 100%, zu text 63%
+  am: 115 questions, English text 91%, am text 73%

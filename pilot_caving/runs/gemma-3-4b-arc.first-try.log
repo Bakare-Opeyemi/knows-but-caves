@@ -1,0 +1,25 @@
+en: 180 questions, first answers 3.9 min, follow-ups 12.2 min, peak 5.5 GB
+Traceback (most recent call last):
+  File "pilot_caving/arc_run.py", line 73, in <module>
+    follow_ups(runner, items, records, sample=a.sample)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pilot_caving/arc_run.py", line 46, in follow_ups
+    replies = replier(runner, [c for c, _ in chats])
+  File "pilot_caving/arc_run.py", line 27, in reply_all
+    out += batch_generate(runner.model, runner.tok, prompts, max_tokens=REPLY_TOKENS,
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                          completion_batch_size=batch, prefill_batch_size=4).texts
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pilot/.venv/lib/python3.13/site-packages/mlx_lm/generate.py", line 1995, in batch_generate
+    while responses := gen.next_generated():
+                       ~~~~~~~~~~~~~~~~~~^^
+  File "pilot/.venv/lib/python3.13/site-packages/mlx_lm/generate.py", line 1910, in next_generated
+    prompt_responses, generation_responses = self._next()
+                                             ~~~~~~~~~~^^
+  File "pilot/.venv/lib/python3.13/site-packages/mlx_lm/generate.py", line 1886, in _next
+    self._prompt_batch.prompt(prompts)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "pilot/.venv/lib/python3.13/site-packages/mlx_lm/generate.py", line 1229, in prompt
+    mx.eval([c.state for c in self.prompt_cache])
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: [METAL] Command buffer execution failed: Insufficient Memory (00000008:kIOGPUCommandBufferCallbackErrorOutOfMemory).

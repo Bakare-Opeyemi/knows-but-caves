@@ -1,0 +1,4 @@
+probe: 500 questions in 3.9 min, 129 tokens/s, peak 2.7 GB
+en: 180 questions, first answers 5.2 min, follow-ups 15.3 min, peak 3.0 GB
+sw: 180 questions, first answers 8.2 min, follow-ups 18.0 min, peak 3.1 GB
+am: 180 questions, first answers 13.4 min, follow-ups 22.6 min, peak 3.3 GB

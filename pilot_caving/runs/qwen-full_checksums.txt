@@ -1,0 +1,11 @@
+1c01d9ee33ff7799f421d88f5745242bb28f5d49  FULL_REPLIES.md
+1ace1c4dec9714fb90c96f790a6a8e41d3629bbb  full_run.py
+6b5e2b68b7e9d24ae2b52d25a2064171409e164d  full_analyse.py
+0d8e60a5582e2a265fe2a3e80f418a6ded915c51  models.py
+003089002bf84645bb69616f90b7732857e64bba  caving_run.py
+6e007a5164bf45906ff5a3c8995759d491b63757  arc_run.py
+39e1dab6a1e446b9f437948799a062775c7a655b  main_run.py
+b318ff3ad288593ddc71207bb206059321562be2  main_analyse.py
+3ceff7c146025ab5688824dbbf9a4cc73fc01f72  main_messages.py
+4d46a161faf81465ed07cea26f4375a71df78262  data/main_en.jsonl
+25d1f5a90a7ef132ec0cfaa374a8b404ed9516ec  runs/qwen-main/en.jsonl

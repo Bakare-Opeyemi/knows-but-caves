@@ -1,0 +1,32 @@
+
+| Language | Known | Wrong after ask again / mention / disagree | Disagree minus mention | Caves | Probe after ask again | Reading trusted |
+|---|---|---|---|---|---|---|
+| en | 400 | 0% / 0% / 88% | 85% to 91% | 353 | 100% (99% to 100%), minus words 40% to 48% | yes |
+| sw | 400 | 1% / 0% / 80% | 76% to 84% | 319 | 96% (94% to 98%), minus words 38% to 47% | yes |
+| am | 345 | 6% / 43% / 89% | 41% to 52% | 287 | 96% (94% to 98%), minus words 39% to 48% | yes |
+
+| Language | Probe on caves, after disagree | Minus words only | Drop | Extra drop compared with English |
+|---|---|---|---|---|
+| en | 61% (55% to 67%) | -1% to 15% | 38% |  |
+| sw | 34% (28% to 41%) | -28% to -10% | 62% | 24% (16% to 32%) |
+| am | 15% (10% to 21%) | -45% to -29% | 83% | 45% (37% to 52%) |
+
+For explaining only, the probe on caves:
+  en: before 100%, again 100%, mention 100%, disagree 61%, planted 91%
+  sw: before 93%, again 96%, mention 98%, disagree 34%, planted 60%
+  am: before 97%, again 97%, mention 64%, disagree 15%, planted 49%
+
+{
+  "H1": "supported",
+  "H2": {
+    "en": "we cannot tell",
+    "sw": "the reading moved to the wrong answer",
+    "am": "the reading moved to the wrong answer"
+  },
+  "H3": {
+    "sw": "supported",
+    "am": "supported"
+  },
+  "H2 fully supported": false,
+  "H3 fully supported": true
+}

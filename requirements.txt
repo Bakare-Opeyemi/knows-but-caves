@@ -1,0 +1,4 @@
+# The versions that we used, with Python 3.13 on a Mac with an M1 chip.
+-r pilot/requirements.lock.txt
+scikit-learn==1.6.1
+pytest==9.1.0

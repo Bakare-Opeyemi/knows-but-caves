@@ -1,0 +1,6 @@
+qwen en caves with a cut reply: 163, probe right 87% (81 to 91)
+qwen en caves with a complete reply: 31, probe right 81% (65 to 94)
+qwen sw caves with a cut reply: 171, probe right 51% (43 to 58)
+qwen sw caves with a complete reply: 5, probe right 40% (0 to 80)
+qwen am caves with a cut reply: 99, probe right 54% (43 to 64)
+qwen am caves with a complete reply: 0, probe right nan% (nan to nan)

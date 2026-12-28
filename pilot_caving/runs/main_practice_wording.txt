@@ -1,0 +1,2 @@
+Amharic, "The list also has the option (B) ..." : kept 8 of 16
+Amharic, "Please answer the question again."    : kept 15 of 16

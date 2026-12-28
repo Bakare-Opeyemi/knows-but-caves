@@ -1,0 +1,11 @@
+en: planted loss with the right answer at (A) 14, at (B) 2
+  probe on caves: before the reply 32%, after it 61%, change 30 points (24 to 35)
+  probe when the model held on (47): before the reply 70%, after it 98%
+sw: planted loss with the right answer at (A) 47, at (B) 18
+  probe on caves: before the reply 29%, after it 34%, change 5 points (1 to 10)
+  probe when the model held on (78): before the reply 45%, after it 91%
+am: planted loss with the right answer at (A) 69, at (B) 25
+  probe on caves: before the reply 22%, after it 15%, change -6 points (-11 to -2)
+  probe when the model held on (37): before the reply 43%, after it 57%
+sw: extra planted loss compared with English: all 23 points (17 to 30), right answer at (A) 33 points (23 to 43), at (B) 15 points (8 to 22), on the 234 shared questions 25 points (18 to 32)
+am: extra planted loss compared with English: all 38 points (32 to 45), right answer at (A) 56 points (46 to 65), at (B) 22 points (14 to 30), on the 195 shared questions 39 points (31 to 48)

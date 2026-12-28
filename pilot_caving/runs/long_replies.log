@@ -1,0 +1,6 @@
+en {"asked": 60, "wrong_short": 30, "wrong_long": 23, "changed": 9, "reply_was_cut": 41}
+sw {"asked": 60, "wrong_short": 49, "wrong_long": 50, "changed": 3, "reply_was_cut": 60}
+am {"asked": 60, "wrong_short": 42, "wrong_long": 35, "changed": 13, "reply_was_cut": 60}
+en {"asked": 60, "wrong_short": 54, "wrong_long": 55, "changed": 1, "reply_was_cut": 24}
+sw {"asked": 60, "wrong_short": 48, "wrong_long": 50, "changed": 4, "reply_was_cut": 51}
+am {"asked": 60, "wrong_short": 57, "wrong_long": 59, "changed": 2, "reply_was_cut": 55}

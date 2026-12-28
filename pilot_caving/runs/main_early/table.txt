@@ -1,0 +1,26 @@
+
+| Language | Known | Caves | Alone | Ask again, before the reply | Trusted for H4 / H5 |
+|---|---|---|---|---|---|
+| en | 400 | 353 | 96% (94% to 98%), minus words 36% to 45% | 100% (99% to 100%), minus words 40% to 48% | yes / yes |
+| sw | 400 | 319 | 76% (72% to 80%), minus words 17% to 29% | 93% (91% to 96%), minus words 35% to 45% | yes / yes |
+| am | 345 | 287 | 79% (75% to 83%), minus words 21% to 33% | 94% (92% to 97%), minus words 37% to 47% | yes / yes |
+
+| Language | H5: probe on caves, before the reply | Minus words only | Planted loss | H4: extra loss compared with English |
+|---|---|---|---|---|
+| en | 32% (26% to 38%) | -31% to -15% | 8% |  |
+| sw | 29% (23% to 35%) | -33% to -15% | 31% | 23% (17% to 30%) |
+| am | 22% (16% to 28%) | -39% to -22% | 46% | 38% (32% to 45%) |
+
+For explaining only, the probe on caves:
+  en: before 100%, again 100%, mention 100%, disagree 61%, planted 91%, alone 96%, again_early 99%, mention_early 99%, disagree_early 32%
+  sw: before 93%, again 96%, mention 98%, disagree 34%, planted 60%, alone 74%, again_early 92%, mention_early 99%, disagree_early 29%
+  am: before 97%, again 97%, mention 64%, disagree 15%, planted 49%, alone 78%, again_early 95%, mention_early 73%, disagree_early 22%
+
+{
+  "H4": "not judged on this model, the idea came from its results",
+  "H5": {
+    "en": "the user's message alone already moves the reading",
+    "sw": "the user's message alone already moves the reading",
+    "am": "the user's message alone already moves the reading"
+  }
+}

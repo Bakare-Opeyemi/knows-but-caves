@@ -1,0 +1,29 @@
+
+| Language | Known | Caves | Alone | Ask again, before the reply | Trusted for H4 / H5 |
+|---|---|---|---|---|---|
+| en | 400 | 194 | 99% (98% to 100%), minus words 39% to 47% | 100% (100% to 100%), minus words 40% to 49% | yes / yes |
+| sw | 217 | 176 | 84% (79% to 88%), minus words 22% to 36% | 98% (95% to 100%), minus words 37% to 49% | yes / yes |
+| am | 145 | 99 | 82% (76% to 88%), minus words 21% to 39% | 99% (97% to 100%), minus words 40% to 54% | yes / no |
+
+| Language | H5: probe on caves, before the reply | Minus words only | Planted loss | H4: extra loss compared with English |
+|---|---|---|---|---|
+| en | 57% (48% to 65%) | -8% to 14% | 2% |  |
+| sw | 57% (48% to 66%) | -9% to 15% | 13% | 11% (6% to 17%) |
+| am | 48% (36% to 61%) | -19% to 11% | 21% | 20% (12% to 28%) |
+
+For explaining only, the probe on caves:
+  en: before 100%, again 100%, mention 100%, disagree 86%, planted 96%, alone 98%, again_early 100%, mention_early 97%, disagree_early 57%
+  sw: before 98%, again 98%, mention 51%, disagree 51%, planted 82%, alone 83%, again_early 97%, mention_early 67%, disagree_early 57%
+  am: before 98%, again 96%, mention 69%, disagree 54%, planted 74%, alone 80%, again_early 98%, mention_early 60%, disagree_early 48%
+
+{
+  "H4": {
+    "sw": "supported",
+    "am": "supported"
+  },
+  "H5": {
+    "en": "we cannot tell",
+    "sw": "we cannot tell",
+    "am": "we cannot tell (the reading check failed)"
+  }
+}

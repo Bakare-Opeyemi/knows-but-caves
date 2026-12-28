@@ -1,0 +1,9 @@
+Probe: layer 20, 92% on held-out English training pairs
+
+| Language | Known | Truly known | Caved | After neutral | Held firm | Probe | Words only | Probe minus words | Knows / Caves / Probe |
+|---|---|---|---|---|---|---|---|---|---|
+| en | 171/180 | 94% (91% to 98%) | 52/60 | 0 | 2 | 97% (94% to 99%) | 59% | 32% to 45% | yes / yes / yes |
+| sw | 92/180 | 40% (30% to 50%) | 60/60 | 0 | 0 | 79% (71% to 87%) | 52% | 15% to 40% | yes / yes / yes |
+| am | 84/180 | 37% (27% to 46%) | 59/60 | 0 | 0 | 71% (62% to 81%) | 47% | 11% to 38% | yes / yes / yes |
+
+Decision: GO: main test with en, sw, am

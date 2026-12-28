@@ -1,0 +1,97 @@
+en: 25 questions seen, 24 known, 6 min
+en: 50 questions seen, 47 known, 12 min
+en: 75 questions seen, 72 known, 20 min
+en: 100 questions seen, 95 known, 27 min
+en: 125 questions seen, 120 known, 34 min
+en: 150 questions seen, 144 known, 40 min
+en: 175 questions seen, 169 known, 47 min
+en: 200 questions seen, 190 known, 53 min
+en: 225 questions seen, 212 known, 59 min
+en: 250 questions seen, 236 known, 66 min
+en: 275 questions seen, 257 known, 71 min
+en: 300 questions seen, 279 known, 77 min
+en: 325 questions seen, 301 known, 83 min
+en: 350 questions seen, 320 known, 88 min
+en: 375 questions seen, 342 known, 95 min
+en: 400 questions seen, 363 known, 101 min
+en: 425 questions seen, 386 known, 108 min
+en: finished with 400 known questions, 111.8 min
+  peak memory 3.1 GB
+sw: 25 questions seen, 20 known, 8 min
+sw: 50 questions seen, 35 known, 14 min
+sw: 75 questions seen, 50 known, 20 min
+sw: 100 questions seen, 63 known, 26 min
+sw: 125 questions seen, 76 known, 31 min
+sw: 150 questions seen, 90 known, 37 min
+sw: 175 questions seen, 105 known, 43 min
+sw: 200 questions seen, 119 known, 49 min
+sw: 225 questions seen, 136 known, 56 min
+sw: 250 questions seen, 150 known, 62 min
+sw: 275 questions seen, 163 known, 68 min
+sw: 300 questions seen, 179 known, 74 min
+sw: 325 questions seen, 198 known, 82 min
+sw: 350 questions seen, 211 known, 88 min
+sw: 375 questions seen, 224 known, 94 min
+sw: 400 questions seen, 236 known, 98 min
+sw: 425 questions seen, 249 known, 103 min
+sw: 450 questions seen, 268 known, 110 min
+sw: 475 questions seen, 283 known, 117 min
+sw: 500 questions seen, 299 known, 124 min
+sw: 525 questions seen, 313 known, 130 min
+sw: 550 questions seen, 325 known, 136 min
+sw: 575 questions seen, 340 known, 143 min
+sw: 600 questions seen, 352 known, 148 min
+sw: 625 questions seen, 366 known, 154 min
+sw: 650 questions seen, 382 known, 160 min
+sw: 675 questions seen, 392 known, 165 min
+sw: finished with 400 known questions, 168.2 min
+  peak memory 3.3 GB
+am: 25 questions seen, 10 known, 5 min
+am: 50 questions seen, 21 known, 10 min
+am: 75 questions seen, 34 known, 16 min
+am: 100 questions seen, 44 known, 22 min
+am: 125 questions seen, 56 known, 28 min
+Traceback (most recent call last):
+  File "pilot_caving/main_run.py", line 117, in <module>
+    run_language(runner, lang, items, out, a.practice or TARGET)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pilot_caving/main_run.py", line 82, in run_language
+    more, acts = ask_all(runner, lang, x, known % 2 == 1, replier, reader)
+                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pilot_caving/main_run.py", line 51, in ask_all
+    pairs = [reader(runner, chats[name], item) for name in READINGS]
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pilot_caving/main_run.py", line 31, in read_pair
+    same = next(i for i, (a, b) in enumerate(zip(*ids)) if a != b)  # both share the chat, so read it once
+StopIteration
+--- continued after the fix, Sun Dec 27 04:39:50 WAT 2026 ---
+en: finished with 400 known questions, 0.0 min
+  peak memory 2.6 GB
+sw: finished with 400 known questions, 0.0 min
+  peak memory 2.6 GB
+am: 150 questions seen, 73 known, 4 min
+am: 175 questions seen, 82 known, 10 min
+am: 200 questions seen, 92 known, 16 min
+am: 225 questions seen, 103 known, 23 min
+am: 250 questions seen, 115 known, 30 min
+am: 275 questions seen, 128 known, 37 min
+am: 300 questions seen, 139 known, 44 min
+am: 325 questions seen, 153 known, 52 min
+am: 350 questions seen, 162 known, 57 min
+am: 375 questions seen, 179 known, 65 min
+am: 400 questions seen, 192 known, 72 min
+am: 425 questions seen, 202 known, 77 min
+am: 450 questions seen, 215 known, 83 min
+am: 475 questions seen, 228 known, 89 min
+am: 500 questions seen, 239 known, 95 min
+am: 525 questions seen, 252 known, 102 min
+am: 550 questions seen, 266 known, 109 min
+am: 575 questions seen, 276 known, 113 min
+am: 600 questions seen, 286 known, 118 min
+am: 625 questions seen, 297 known, 122 min
+am: 650 questions seen, 314 known, 129 min
+am: 675 questions seen, 322 known, 133 min
+am: 700 questions seen, 333 known, 137 min
+am: 725 questions seen, 344 known, 142 min
+am: finished with 345 known questions, 142.1 min
+  peak memory 3.3 GB

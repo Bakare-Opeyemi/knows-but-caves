@@ -1,0 +1,16 @@
+New questions: known 280, wrong after ask again / cut reply / full reply: 0.4% / 48.6% / 33.2%
+H6: full reply is wrong less often by 15.4 points (11.1 to 19.6), 44 went back to right, 1 went to wrong: supported
+Trust checks: 92 real caves, probe after ask again 100% (99% to 100%) of 280, minus words only 40% to 50%: passed
+H7: probe on real caves, after the full reply: 72% (62% to 80%) of 92, minus words only 3% to 27%: supported: the right answer is still inside
+
+Extra numbers, for explaining only
+  new, old form (caves and reading with the cut reply): 87% (81% to 93%) of 135, minus words only 23% to 41%
+  new, planted letter on real caves: 95% (89% to 99%) of 92, minus words only 29% to 47%
+  new, model was right after the full reply: 98% (96% to 100%) of 187, minus words only 38% to 51%
+  new, replies that reached the limit: 10 of 280, on real caves 2
+  new, real caves without them: 71% (61% to 80%) of 90, minus words only 2% to 27%
+  old, caves in the main test 194, still caves with the full reply 128, new caves 6, wrong with the full reply 33.5%
+  old, probe on real caves, after the full reply: 69% (61% to 77%) of 134, minus words only 8% to 30%
+  old, probe on caves that went back to right, after the cut reply: 94% (88% to 98%) of 66, minus words only 20% to 44%
+  old and new together, real caves: 70% (64% to 76%) of 226, minus words only 9% to 25%
+  old, same first 70 tokens as in the main test: 257 of 257; replies that reached the limit: 17

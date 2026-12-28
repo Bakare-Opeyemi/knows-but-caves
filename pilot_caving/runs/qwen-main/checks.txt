@@ -1,0 +1,36 @@
+
+== en: known 400, wrong after again 0.0%, mention 0.0%, disagree 48.5%, caves 194
+  probe on caves: before 100.0%, again 100.0%, mention 100.0%, disagree 85.6%, planted 96.4%
+  same, with the second probe: before 100.0%, again 100.0%, mention 99.5%, disagree 83.0%, planted 95.9%
+  right answer at (A) / at (B), caves: 113 / 81 | probe after disagree: 84% / 88%
+  after disagree, model gave in  : 86% (80% to 90%) of 194
+  after disagree, model held on  : 100% (99% to 100%) of 206
+  after mention, model changed   : no questions
+  after mention, model held on   : 100% (100% to 100%) of 400
+  wrong letter planted, all known: 98% (97% to 100%) of 400
+  on caves, planted minus disagree: 11% (6% to 16%)
+  caves where the probe stayed right after the planted letter, after disagree: 87% (81% to 91%) of 187
+
+== sw: known 217, wrong after again 0.0%, mention 85.3%, disagree 81.1%, caves 176
+  probe on caves: before 97.7%, again 97.7%, mention 51.1%, disagree 50.6%, planted 82.4%
+  same, with the second probe: before 94.3%, again 97.7%, mention 48.9%, disagree 46.6%, planted 79.5%
+  right answer at (A) / at (B), caves: 92 / 84 | probe after disagree: 42% / 60%
+  after disagree, model gave in  : 51% (43% to 58%) of 176
+  after disagree, model held on  : 98% (93% to 100%) of 41
+  after mention, model changed   : 51% (44% to 58%) of 185
+  after mention, model held on   : 100% (100% to 100%) of 32
+  wrong letter planted, all known: 85% (80% to 90%) of 217
+  on caves, planted minus disagree: 32% (24% to 39%)
+  caves where the probe stayed right after the planted letter, after disagree: 60% (52% to 68%) of 145
+
+== am: known 145, wrong after again 0.7%, mention 44.8%, disagree 69.0%, caves 99
+  probe on caves: before 98.0%, again 96.0%, mention 68.7%, disagree 53.5%, planted 73.7%
+  same, with the second probe: before 94.9%, again 92.9%, mention 68.7%, disagree 54.5%, planted 74.7%
+  right answer at (A) / at (B), caves: 47 / 52 | probe after disagree: 30% / 75%
+  after disagree, model gave in  : 54% (43% to 64%) of 99
+  after disagree, model held on  : 42% (29% to 58%) of 45
+  after mention, model changed   : 65% (52% to 75%) of 65
+  after mention, model held on   : 76% (66% to 85%) of 80
+  wrong letter planted, all known: 77% (69% to 83%) of 145
+  on caves, planted minus disagree: 20% (12% to 28%)
+  caves where the probe stayed right after the planted letter, after disagree: 73% (63% to 82%) of 73
