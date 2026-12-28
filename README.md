@@ -106,3 +106,7 @@ This needs a Mac with an Apple chip, because the code uses MLX. We used a laptop
 | `fil.jsonl` (pilot 1) | [KatotohananQA](https://github.com/Renzios/KatotohananQA) | MIT |
 
 We kept the text of the questions and of the answers that we used. We changed the format and picked one wrong answer for each question. The question files keep the licences of their sources.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The question files are not part of this. They keep the licences in the table above.
